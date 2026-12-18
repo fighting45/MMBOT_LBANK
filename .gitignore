@@ -1,0 +1,37 @@
+﻿# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local config
+config.py
+.env
+.env.*
+!.env.example
+.secret.key
+users.db
+
+# Runtime data (auth, logs, live state, account balances/trades)
+data/users.json
+data/login_logs.json
+data/regime_state.json
+data/trap_state.json
+data/user_buys.json
+data/daily_reports.json
+data/external_trades.json
+
+# Logs, backups, locks & generated reports
+logs/
+*.log
+*.bak
+*.lock
+daily_report_latest.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
